@@ -119,7 +119,7 @@ parts:
     plugin: autotools
     source: https://github.com/avahi/avahi.git
     source-type: git
-    source-tag: 'v0.9-rc5'
+    source-tag: 'v0.9-rc4'
     source-depth: 1
     autotools-configure-parameters:
       - --prefix=/usr
